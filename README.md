@@ -6,9 +6,9 @@
 
 ## Abner Jacinto
 
-<img src="https://img.shields.io/badge/Full--Stack%20Developer-8b6cff?style=flat-square" alt="Full-Stack Developer">
+<img src="https://img.shields.io/badge/Arquitecto%20de%20soluciones%20backend-8b6cff?style=flat-square" alt="Arquitecto de soluciones backend">
 
-> “Software en la nube para negocios que crecen.”<br>
+> “Sistemas distribuidos seguros, mantenibles y de alto rendimiento.”<br>
 > <sub>Fundador de Quantika</sub>
 
 ---
@@ -29,7 +29,8 @@
 
 <sub>Redes</sub>
 
-<a href="https://www.linkedin.com/company/quantikapos/"><img src="https://img.shields.io/badge/LinkedIn-QuantikaPOS-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a><br>
+<a href="https://www.linkedin.com/in/abnerjacinto"><img src="https://img.shields.io/badge/LinkedIn-abnerjacinto-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a><br>
+<a href="https://www.linkedin.com/company/quantikapos/"><img src="https://img.shields.io/badge/LinkedIn-QuantikaPOS-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn QuantikaPOS"></a><br>
 <a href="https://www.facebook.com/QuantikaPOS"><img src="https://img.shields.io/badge/Facebook-Quantika%20POS-1877F2?style=flat-square&logo=facebook&logoColor=white" alt="Facebook"></a><br>
 <a href="https://github.com/abnerjacinto"><img src="https://img.shields.io/badge/GitHub-@abnerjacinto-3a3555?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
 
@@ -74,6 +75,16 @@
 </tr>
 </table>
 
+### 🟣 Experiencia
+
+<table>
+<tr><td width="48"><img src="assets/qpos.png" width="40" alt=""></td><td><sub>Fundador y arquitecto de software</sub><br><b>Quantika</b></td><td align="right"><sub>Proyecto propio</sub><br><sub>Guatemala</sub></td></tr>
+<tr><td width="48"><img src="assets/ge.png" width="40" alt=""></td><td><sub>Analista programador</sub><br><b>Fundación Genesis Empresarial</b></td><td align="right"><sub>Jul 2021 – Actual</sub><br><sub>Microservicios, event-driven,<br>Kubernetes</sub></td></tr>
+<tr><td width="48"><img src="assets/tt.png" width="40" alt=""></td><td><sub>Ingeniero backend</sub><br><b>Tecnología Transaccional</b></td><td align="right"><sub>Sep 2020 – Jul 2021</sub><br><sub>Billetera electrónica<br>en .NET Core, BFF</sub></td></tr>
+<tr><td width="48"><img src="assets/lx.png" width="40" alt=""></td><td><sub>Ingeniero full-stack</sub><br><b>Lynx Solutions</b></td><td align="right"><sub>Mar 2020 – Ago 2020</sub><br><sub>Angular, React<br>y automatización</sub></td></tr>
+<tr><td width="48"><img src="assets/sb.png" width="40" alt=""></td><td><sub>Ingeniero full-stack</sub><br><b>Sanbar Solutions</b></td><td align="right"><sub>2018 – 2020</sub><br><sub>APIs .NET Core<br>y apps Xamarin</sub></td></tr>
+</table>
+
 ### 🟣 Productos
 
 <table>
@@ -88,49 +99,69 @@
 ### 🟣 Skills
 
 <table>
-<tr><td width="110">⚙️ <b>Backend</b></td><td>
-<img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET">
-<img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white" alt="C#">
-<img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go">
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
-<img src="https://img.shields.io/badge/EF%20Core-512BD4?style=flat-square" alt="EF Core">
+<tr><td width="110">◇ <b>Arquitectura</b></td><td>
+<img src="https://img.shields.io/badge/DDD-3a2f55?style=flat-square" alt="DDD">
+<img src="https://img.shields.io/badge/TDD-3a2f55?style=flat-square" alt="TDD">
+<img src="https://img.shields.io/badge/C4-3a2f55?style=flat-square" alt="C4">
+<img src="https://img.shields.io/badge/Clean%20Architecture-3a2f55?style=flat-square" alt="Clean Architecture"><br>
+<img src="https://img.shields.io/badge/Microservicios-3a2f55?style=flat-square" alt="Microservicios">
+<img src="https://img.shields.io/badge/Event--Driven-3a2f55?style=flat-square" alt="Event-Driven">
+<img src="https://img.shields.io/badge/Event%20Sourcing-3a2f55?style=flat-square" alt="Event Sourcing">
+<img src="https://img.shields.io/badge/CQRS-3a2f55?style=flat-square" alt="CQRS"><br>
+<img src="https://img.shields.io/badge/SAGA-3a2f55?style=flat-square" alt="SAGA">
+<img src="https://img.shields.io/badge/API%20Gateway-3a2f55?style=flat-square" alt="API Gateway">
+<img src="https://img.shields.io/badge/BFF-3a2f55?style=flat-square" alt="BFF">
 </td></tr>
-<tr><td>🖥️ <b>Frontend</b></td><td>
+<tr><td width="110">⚙️ <b>Backend</b></td><td>
+<img src="https://img.shields.io/badge/.NET%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET Core">
+<img src="https://img.shields.io/badge/C%23-239120?style=flat-square" alt="C#">
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
+<img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" alt="NestJS"><br>
+<img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go">
+<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin">
+<img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot">
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+</td></tr>
+<tr><td width="110">📱 <b>Frontend<br>y móvil</b></td><td>
 <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white" alt="Angular">
 <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
-<img src="https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white" alt="Astro">
-<img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind">
+<img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter"><br>
+<img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart">
+<img src="https://img.shields.io/badge/React%20Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native">
+<img src="https://img.shields.io/badge/Xamarin-3498DB?style=flat-square&logo=xamarin&logoColor=white" alt="Xamarin">
+<img src="https://img.shields.io/badge/Ionic-3880FF?style=flat-square&logo=ionic&logoColor=white" alt="Ionic">
 </td></tr>
-<tr><td>🗄️ <b>Infra y datos</b></td><td>
+<tr><td width="110">🗄️ <b>Datos y<br>mensajería</b></td><td>
 <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
-<img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions">
-<img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white" alt="Nginx">
-<img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare">
+<img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square" alt="SQL Server">
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL">
+<img src="https://img.shields.io/badge/Oracle-F80000?style=flat-square" alt="Oracle"><br>
+<img src="https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" alt="Kafka">
+<img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white" alt="RabbitMQ">
 </td></tr>
-<tr><td>🔌 <b>Integraciones</b></td><td>
-<img src="https://img.shields.io/badge/FEL%20(SAT)-3a2f55?style=flat-square" alt="FEL">
+<tr><td width="110">☁️ <b>DevOps</b></td><td>
+<img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes">
+<img src="https://img.shields.io/badge/AKS-0078D4?style=flat-square" alt="AKS">
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
+<img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"><br>
+<img src="https://img.shields.io/badge/OpenTelemetry-425CC7?style=flat-square&logo=opentelemetry&logoColor=white" alt="OpenTelemetry">
+<img src="https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black" alt="Swagger">
+</td></tr>
+<tr><td width="110">🔌 <b>Integraciones</b></td><td>
+<img src="https://img.shields.io/badge/FEL%20%28SAT%29-3a2f55?style=flat-square" alt="FEL (SAT)">
 <img src="https://img.shields.io/badge/WhatsApp-25D366?style=flat-square&logo=whatsapp&logoColor=white" alt="WhatsApp">
 <img src="https://img.shields.io/badge/Meta%20Ads-0467DF?style=flat-square&logo=meta&logoColor=white" alt="Meta Ads">
 <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase">
 </td></tr>
 </table>
 
-### 🟣 En qué trabajo
+### 🟣 Educación
 
 <table>
 <tr>
-<td width="50%" valign="top">🏢 <sub>Arquitectura</sub><br><b>SaaS multi-tenant</b><br><sub>Una base de datos por cliente<br>y migraciones por tenant.</sub></td>
-<td width="50%" valign="top">🧾 <sub>Guatemala</sub><br><b>Facturación electrónica</b><br><sub>FEL de la SAT integrada al punto de venta.</sub></td>
-</tr>
-<tr>
-<td valign="top">🛒 <sub>E-commerce</sub><br><b>Comercio conectado</b><br><sub>Tienda física y en línea<br>con un solo inventario.</sub></td>
-<td valign="top">💬 <sub>Mensajería</sub><br><b>WhatsApp y push</b><br><sub>Pedidos, avisos y atención desde el chat.</sub></td>
-</tr>
-<tr>
-<td valign="top">📈 <sub>Marketing</sub><br><b>Meta Ads y Pixel</b><br><sub>Campañas y métricas por marca<br>en un panel propio.</sub></td>
-<td valign="top">🚀 <sub>Despliegue</sub><br><b>Docker y CI</b><br><sub>Imágenes construidas en GitHub Actions.</sub></td>
+<td width="50%" valign="top"><img src="assets/umg.png" width="32" alt=""> <sub>Universidad Mariano Gálvez</sub><br><b>Maestría en seguridad<br>de sistemas</b><br><sub>Sep 2015 – Jun 2016</sub></td>
+<td width="50%" valign="top"><img src="assets/umg.png" width="32" alt=""> <sub>Universidad Mariano Gálvez</sub><br><b>Ingeniería en sistemas de información<br>y ciencias de la computación</b><br><sub>Sep 2011 – Jun 2015</sub></td>
 </tr>
 </table>
 
