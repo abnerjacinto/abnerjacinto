@@ -51,7 +51,7 @@
 <a href="https://cloudshop.gt"><img src="assets/qpos-thumb.jpg" width="168" alt="Quantika POS"></a>
 
 **Quantika POS**<br>
-<sub>Punto de venta en la nube con inventario, facturación electrónica FEL y tienda en línea.</sub>
+<sub>Punto de venta en la nube<br>con inventario, FEL<br>y tienda en línea.</sub>
 
 🔗 [cloudshop.gt](https://cloudshop.gt)
 </td>
@@ -59,7 +59,7 @@
 <a href="https://medica.gt"><img src="assets/medica-thumb.jpg" width="168" alt="Médica GT"></a>
 
 **Médica GT**<br>
-<sub>Software para clínicas: citas, expedientes clínicos y cobros.</sub>
+<sub>Software para clínicas:<br>citas, expedientes<br>clínicos y cobros.</sub>
 
 🔗 [medica.gt](https://medica.gt)
 </td>
@@ -67,7 +67,7 @@
 <a href="https://arka.gt"><img src="assets/arka-thumb.jpg" width="168" alt="ARKA.gt"></a>
 
 **ARKA.gt**<br>
-<sub>Directorio de negocios y servicios verificados de Guatemala.</sub>
+<sub>Directorio de negocios<br>y servicios verificados<br>de Guatemala.</sub>
 
 🔗 [arka.gt](https://arka.gt)
 </td>
@@ -121,15 +121,15 @@
 
 <table>
 <tr>
-<td width="50%" valign="top">🏢 <sub>Arquitectura</sub><br><b>SaaS multi-tenant</b><br><sub>Una base de datos por cliente y migraciones por tenant.</sub></td>
+<td width="50%" valign="top">🏢 <sub>Arquitectura</sub><br><b>SaaS multi-tenant</b><br><sub>Una base de datos por cliente<br>y migraciones por tenant.</sub></td>
 <td width="50%" valign="top">🧾 <sub>Guatemala</sub><br><b>Facturación electrónica</b><br><sub>FEL de la SAT integrada al punto de venta.</sub></td>
 </tr>
 <tr>
-<td valign="top">🛒 <sub>E-commerce</sub><br><b>Comercio conectado</b><br><sub>Tienda física y en línea con un solo inventario.</sub></td>
+<td valign="top">🛒 <sub>E-commerce</sub><br><b>Comercio conectado</b><br><sub>Tienda física y en línea<br>con un solo inventario.</sub></td>
 <td valign="top">💬 <sub>Mensajería</sub><br><b>WhatsApp y push</b><br><sub>Pedidos, avisos y atención desde el chat.</sub></td>
 </tr>
 <tr>
-<td valign="top">📈 <sub>Marketing</sub><br><b>Meta Ads y Pixel</b><br><sub>Campañas y métricas por marca en un panel propio.</sub></td>
+<td valign="top">📈 <sub>Marketing</sub><br><b>Meta Ads y Pixel</b><br><sub>Campañas y métricas por marca<br>en un panel propio.</sub></td>
 <td valign="top">🚀 <sub>Despliegue</sub><br><b>Docker y CI</b><br><sub>Imágenes construidas en GitHub Actions.</sub></td>
 </tr>
 </table>
