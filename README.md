@@ -48,7 +48,7 @@
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://cloudshop.gt"><img src="assets/qpos-cover.jpg" alt="Quantika POS"></a>
+<a href="https://cloudshop.gt"><img src="assets/qpos-thumb.jpg" width="100%" alt="Quantika POS"></a>
 
 **Quantika POS**<br>
 <sub>Punto de venta en la nube con inventario, facturación electrónica FEL y tienda en línea.</sub>
@@ -56,7 +56,7 @@
 🔗 [cloudshop.gt](https://cloudshop.gt)
 </td>
 <td width="33%" valign="top">
-<a href="https://medica.gt"><img src="assets/medica-cover.jpg" alt="Médica GT"></a>
+<a href="https://medica.gt"><img src="assets/medica-thumb.jpg" width="100%" alt="Médica GT"></a>
 
 **Médica GT**<br>
 <sub>Software para clínicas: citas, expedientes clínicos y cobros.</sub>
@@ -64,7 +64,7 @@
 🔗 [medica.gt](https://medica.gt)
 </td>
 <td width="33%" valign="top">
-<a href="https://arka.gt"><img src="assets/arka-cover.jpg" alt="ARKA.gt"></a>
+<a href="https://arka.gt"><img src="assets/arka-thumb.jpg" width="100%" alt="ARKA.gt"></a>
 
 **ARKA.gt**<br>
 <sub>Directorio de negocios y servicios verificados de Guatemala.</sub>
@@ -80,9 +80,9 @@
 <tr><td width="48"><img src="assets/qpos.png" width="40" alt=""></td><td><sub>Fundador y desarrollador</sub><br><b>Quantika POS</b></td><td align="right"><img src="https://img.shields.io/badge/En%20producción-1f3b31?style=flat-square" alt="En producción"><br><sub>cloudshop.gt</sub></td></tr>
 <tr><td><img src="assets/medica.png" width="40" alt=""></td><td><sub>Fundador y desarrollador</sub><br><b>Médica GT</b></td><td align="right"><img src="https://img.shields.io/badge/En%20producción-1f3b31?style=flat-square" alt="En producción"><br><sub>medica.gt</sub></td></tr>
 <tr><td><img src="assets/arka.png" width="40" alt=""></td><td><sub>Fundador y desarrollador</sub><br><b>ARKA.gt</b></td><td align="right"><img src="https://img.shields.io/badge/En%20producción-1f3b31?style=flat-square" alt="En producción"><br><sub>arka.gt</sub></td></tr>
-<tr><td><img src="https://img.shields.io/badge/BO-3a2f55?style=for-the-badge" height="28" alt=""></td><td><sub>Plataforma interna</sub><br><b>Backoffice SaaS</b></td><td align="right"><img src="https://img.shields.io/badge/En%20producción-1f3b31?style=flat-square" alt="En producción"><br><sub>Tenants, cobros y Meta Ads</sub></td></tr>
-<tr><td><img src="https://img.shields.io/badge/ERP-1f5f8b?style=for-the-badge" height="28" alt=""></td><td><sub>Contabilidad</sub><br><b>Quantika ERP</b></td><td align="right"><img src="https://img.shields.io/badge/En%20desarrollo-8b6cff?style=flat-square" alt="En desarrollo"><br><sub>Contabilidad, tesorería y nómina</sub></td></tr>
-<tr><td><img src="https://img.shields.io/badge/QP-b4486b?style=for-the-badge" height="28" alt=""></td><td><sub>Eventos</sub><br><b>QuantikaPass</b></td><td align="right"><img src="https://img.shields.io/badge/En%20desarrollo-8b6cff?style=flat-square" alt="En desarrollo"><br><sub>Invitaciones con código QR</sub></td></tr>
+<tr><td><img src="assets/bo.png" width="40" alt=""></td><td><sub>Plataforma interna</sub><br><b>Backoffice SaaS</b></td><td align="right"><img src="https://img.shields.io/badge/En%20producción-1f3b31?style=flat-square" alt="En producción"><br><sub>Tenants, cobros y Meta Ads</sub></td></tr>
+<tr><td><img src="assets/erp.png" width="40" alt=""></td><td><sub>Contabilidad</sub><br><b>Quantika ERP</b></td><td align="right"><img src="https://img.shields.io/badge/En%20desarrollo-8b6cff?style=flat-square" alt="En desarrollo"><br><sub>Contabilidad, tesorería y nómina</sub></td></tr>
+<tr><td><img src="assets/qp.png" width="40" alt=""></td><td><sub>Eventos</sub><br><b>QuantikaPass</b></td><td align="right"><img src="https://img.shields.io/badge/En%20desarrollo-8b6cff?style=flat-square" alt="En desarrollo"><br><sub>Invitaciones con código QR</sub></td></tr>
 </table>
 
 ### 🟣 Skills
@@ -121,14 +121,20 @@
 
 <table>
 <tr>
-<td width="33%" valign="top">🏢 <sub>Arquitectura</sub><br><b>SaaS multi-tenant</b><br><sub>Una base de datos por cliente y migraciones por tenant.</sub></td>
-<td width="33%" valign="top">🧾 <sub>Guatemala</sub><br><b>Facturación electrónica</b><br><sub>FEL de la SAT integrada al punto de venta.</sub></td>
-<td width="33%" valign="top">🛒 <sub>E-commerce</sub><br><b>Comercio conectado</b><br><sub>Tienda física y en línea con un solo inventario.</sub></td>
+<td width="50%" valign="top">🏢 <sub>Arquitectura</sub><br><b>SaaS multi-tenant</b><br><sub>Una base de datos por cliente y migraciones por tenant.</sub></td>
+<td width="50%" valign="top">🧾 <sub>Guatemala</sub><br><b>Facturación electrónica</b><br><sub>FEL de la SAT integrada al punto de venta.</sub></td>
 </tr>
 <tr>
+<td valign="top">🛒 <sub>E-commerce</sub><br><b>Comercio conectado</b><br><sub>Tienda física y en línea con un solo inventario.</sub></td>
 <td valign="top">💬 <sub>Mensajería</sub><br><b>WhatsApp y push</b><br><sub>Pedidos, avisos y atención desde el chat.</sub></td>
+</tr>
+<tr>
 <td valign="top">📈 <sub>Marketing</sub><br><b>Meta Ads y Pixel</b><br><sub>Campañas y métricas por marca en un panel propio.</sub></td>
 <td valign="top">🚀 <sub>Despliegue</sub><br><b>Docker y CI</b><br><sub>Imágenes construidas en GitHub Actions.</sub></td>
+</tr>
+</table>
+
+</td>
 </tr>
 </table>
 
