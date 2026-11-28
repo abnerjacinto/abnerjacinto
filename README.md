@@ -48,27 +48,37 @@
 
 <table>
 <tr>
-<td width="33%" valign="top">
-<a href="https://cloudshop.gt"><img src="assets/qpos-thumb.jpg" width="168" alt="Quantika POS"></a>
+<td width="50%" valign="top">
+<a href="https://cloudshop.gt"><img src="assets/qpos-thumb.jpg" width="240" alt="Quantika POS"></a>
 
 **Quantika POS**<br>
-<sub>Punto de venta en la nube<br>con inventario, FEL<br>y tienda en línea.</sub>
+<sub>Punto de venta en la nube<br>con inventario, FEL y tienda en línea.</sub>
 
 🔗 [cloudshop.gt](https://cloudshop.gt)
 </td>
-<td width="33%" valign="top">
-<a href="https://medica.gt"><img src="assets/medica-thumb.jpg" width="168" alt="Médica GT"></a>
+<td width="50%" valign="top">
+<a href="https://restytap.com"><img src="assets/resty-thumb.jpg" width="240" alt="RestyTap"></a>
+
+**RestyTap**<br>
+<sub>Punto de venta para restaurantes:<br>mesas, comandas, caja, delivery y FEL.</sub>
+
+🔗 [restytap.com](https://restytap.com)
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://medica.gt"><img src="assets/medica-thumb.jpg" width="240" alt="Médica GT"></a>
 
 **Médica GT**<br>
-<sub>Software para clínicas:<br>citas, expedientes<br>clínicos y cobros.</sub>
+<sub>Software para clínicas:<br>citas, expedientes clínicos y cobros.</sub>
 
 🔗 [medica.gt](https://medica.gt)
 </td>
-<td width="33%" valign="top">
-<a href="https://arka.gt"><img src="assets/arka-thumb.jpg" width="168" alt="ARKA.gt"></a>
+<td width="50%" valign="top">
+<a href="https://arka.gt"><img src="assets/arka-thumb.jpg" width="240" alt="ARKA.gt"></a>
 
 **ARKA.gt**<br>
-<sub>Directorio de negocios<br>y servicios verificados<br>de Guatemala.</sub>
+<sub>Directorio de negocios<br>y servicios verificados de Guatemala.</sub>
 
 🔗 [arka.gt](https://arka.gt)
 </td>
@@ -89,9 +99,12 @@
 
 <table>
 <tr><td width="48"><img src="assets/qpos.png" width="40" alt=""></td><td><sub>Fundador y desarrollador</sub><br><b>Quantika POS</b></td><td align="right"><img src="https://img.shields.io/badge/En%20producción-1f3b31?style=flat-square" alt="En producción"><br><sub>cloudshop.gt</sub></td></tr>
+<tr><td><img src="assets/resty.png" width="40" alt=""></td><td><sub>Fundador y desarrollador</sub><br><b>RestyTap</b></td><td align="right"><img src="https://img.shields.io/badge/En%20producción-1f3b31?style=flat-square" alt="En producción"><br><sub>restytap.com</sub></td></tr>
 <tr><td><img src="assets/medica.png" width="40" alt=""></td><td><sub>Fundador y desarrollador</sub><br><b>Médica GT</b></td><td align="right"><img src="https://img.shields.io/badge/En%20producción-1f3b31?style=flat-square" alt="En producción"><br><sub>medica.gt</sub></td></tr>
 <tr><td><img src="assets/arka.png" width="40" alt=""></td><td><sub>Fundador y desarrollador</sub><br><b>ARKA.gt</b></td><td align="right"><img src="https://img.shields.io/badge/En%20producción-1f3b31?style=flat-square" alt="En producción"><br><sub>arka.gt</sub></td></tr>
 <tr><td><img src="assets/bo.png" width="40" alt=""></td><td><sub>Plataforma interna</sub><br><b>Backoffice SaaS</b></td><td align="right"><img src="https://img.shields.io/badge/En%20producción-1f3b31?style=flat-square" alt="En producción"><br><sub>Tenants, cobros y Meta Ads</sub></td></tr>
+<tr><td><img src="assets/wallet-mark.svg" width="40" alt=""></td><td><sub>Billetera para cooperativas</sub><br><b>QuantikaWallet</b></td><td align="right"><img src="https://img.shields.io/badge/En%20desarrollo-8b6cff?style=flat-square" alt="En desarrollo"><br><sub>Android, backoffice<br>y KYC biométrico</sub></td></tr>
+<tr><td><img src="assets/hablagt-mark.svg" width="40" alt=""></td><td><sub>PBX y contact center con IA</sub><br><b>HablaGT</b></td><td align="right"><img src="https://img.shields.io/badge/En%20desarrollo-8b6cff?style=flat-square" alt="En desarrollo"><br><sub>Asterisk, agentes de voz<br>y colas</sub></td></tr>
 <tr><td><img src="assets/erp.png" width="40" alt=""></td><td><sub>Contabilidad</sub><br><b>Quantika ERP</b></td><td align="right"><img src="https://img.shields.io/badge/En%20desarrollo-8b6cff?style=flat-square" alt="En desarrollo"><br><sub>Contabilidad, tesorería y nómina</sub></td></tr>
 <tr><td><img src="assets/qp.png" width="40" alt=""></td><td><sub>Eventos</sub><br><b>QuantikaPass</b></td><td align="right"><img src="https://img.shields.io/badge/En%20desarrollo-8b6cff?style=flat-square" alt="En desarrollo"><br><sub>Invitaciones con código QR</sub></td></tr>
 </table>
@@ -118,6 +131,7 @@
 <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
 <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" alt="NestJS"><br>
 <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go">
+<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++">
 <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin">
 <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot">
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
@@ -147,6 +161,26 @@
 <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"><br>
 <img src="https://img.shields.io/badge/OpenTelemetry-425CC7?style=flat-square&logo=opentelemetry&logoColor=white" alt="OpenTelemetry">
 <img src="https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black" alt="Swagger">
+</td></tr>
+<tr><td width="110">🔐 <b>Seguridad e<br>identidad</b></td><td>
+<img src="https://img.shields.io/badge/KYC-3a2f55?style=flat-square" alt="KYC">
+<img src="https://img.shields.io/badge/Biometr%C3%ADa-3a2f55?style=flat-square" alt="Biometría">
+<img src="https://img.shields.io/badge/ONNX%20Runtime-005CED?style=flat-square&logo=onnx&logoColor=white" alt="ONNX Runtime">
+<img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT"><br>
+<img src="https://img.shields.io/badge/2FA%20TOTP-3a2f55?style=flat-square" alt="2FA TOTP">
+</td></tr>
+<tr><td width="110">☎️ <b>Telefonía VoIP</b></td><td>
+<img src="https://img.shields.io/badge/Asterisk-F68F1E?style=flat-square&logo=asterisk&logoColor=white" alt="Asterisk">
+<img src="https://img.shields.io/badge/FreePBX-3a2f55?style=flat-square" alt="FreePBX">
+<img src="https://img.shields.io/badge/SIP-3a2f55?style=flat-square" alt="SIP">
+<img src="https://img.shields.io/badge/ARI%20%C2%B7%20AMI-3a2f55?style=flat-square" alt="ARI · AMI"><br>
+<img src="https://img.shields.io/badge/Contact%20center-3a2f55?style=flat-square" alt="Contact center">
+</td></tr>
+<tr><td width="110">🤖 <b>IA<br>conversacional</b></td><td>
+<img src="https://img.shields.io/badge/Agentes%20de%20voz-3a2f55?style=flat-square" alt="Agentes de voz">
+<img src="https://img.shields.io/badge/OpenAI%20Realtime-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI Realtime">
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain">
+<img src="https://img.shields.io/badge/CrewAI-FF5A50?style=flat-square" alt="CrewAI">
 </td></tr>
 <tr><td width="110">🔌 <b>Integraciones</b></td><td>
 <img src="https://img.shields.io/badge/FEL%20%28SAT%29-3a2f55?style=flat-square" alt="FEL (SAT)">
