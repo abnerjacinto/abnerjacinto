@@ -19,6 +19,13 @@
 | **[ARKA.gt](https://arka.gt)** | Directorio de negocios y servicios verificados de Guatemala: restaurantes, farmacias, talleres y más, con sucursales cerca de ti. |
 | **Backoffice SaaS** | Plataforma central para administrar tenants, planes, suscripciones, cobros y campañas de Meta Ads de todos los productos. |
 
+### 🚧 En desarrollo
+
+| Producto | Qué hará |
+|---|---|
+| **Quantika ERP** | ERP contable SaaS para Guatemala: contabilidad, bancos y tesorería, cuentas por cobrar y pagar, activos fijos, consolidación, inventarios, compras, ventas y nómina guatemalteca (IGSS, Bono 14, aguinaldo). |
+| **QuantikaPass** | Invitaciones digitales con código QR para eventos: panel para organizadores, confirmación de invitados y control de acceso en la entrada. |
+
 ### 🛠️ Stack
 
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
