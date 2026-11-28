@@ -16,6 +16,7 @@
 |---|---|
 | **[Quantika POS](https://cloudshop.gt)** | Punto de venta en la nube con inventario, facturación electrónica FEL y tienda en línea para cada negocio. Multi-sucursal, ventas a crédito, pedidos, comprobantes de pago y notificaciones push. |
 | **[Médica GT](https://medica.gt)** | Software para clínicas: citas, expedientes clínicos y cobros. Odontología, pediatría y estética. |
+| **[ARKA.gt](https://arka.gt)** | Directorio de negocios y servicios verificados de Guatemala: restaurantes, farmacias, talleres y más, con sucursales cerca de ti. |
 | **Backoffice SaaS** | Plataforma central para administrar tenants, planes, suscripciones, cobros y campañas de Meta Ads de todos los productos. |
 
 ### 🛠️ Stack
@@ -41,4 +42,4 @@
 - Despliegues con **Docker** e imágenes construidas en **GitHub Actions**.
 - Integraciones con **WhatsApp**, **Meta Ads** y notificaciones push.
 
-<p align="center"><sub>¿Tu negocio necesita un sistema? Conoce <a href="https://cloudshop.gt">cloudshop.gt</a> · <a href="https://medica.gt">medica.gt</a></sub></p>
+<p align="center"><sub>¿Tu negocio necesita un sistema? Conoce <a href="https://cloudshop.gt">cloudshop.gt</a> · <a href="https://medica.gt">medica.gt</a> · <a href="https://arka.gt">arka.gt</a></sub></p>
