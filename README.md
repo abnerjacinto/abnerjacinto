@@ -48,7 +48,7 @@
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://cloudshop.gt"><img src="assets/qpos-thumb.jpg" width="100%" alt="Quantika POS"></a>
+<a href="https://cloudshop.gt"><img src="assets/qpos-thumb.jpg" width="168" alt="Quantika POS"></a>
 
 **Quantika POS**<br>
 <sub>Punto de venta en la nube con inventario, facturación electrónica FEL y tienda en línea.</sub>
@@ -56,7 +56,7 @@
 🔗 [cloudshop.gt](https://cloudshop.gt)
 </td>
 <td width="33%" valign="top">
-<a href="https://medica.gt"><img src="assets/medica-thumb.jpg" width="100%" alt="Médica GT"></a>
+<a href="https://medica.gt"><img src="assets/medica-thumb.jpg" width="168" alt="Médica GT"></a>
 
 **Médica GT**<br>
 <sub>Software para clínicas: citas, expedientes clínicos y cobros.</sub>
@@ -64,7 +64,7 @@
 🔗 [medica.gt](https://medica.gt)
 </td>
 <td width="33%" valign="top">
-<a href="https://arka.gt"><img src="assets/arka-thumb.jpg" width="100%" alt="ARKA.gt"></a>
+<a href="https://arka.gt"><img src="assets/arka-thumb.jpg" width="168" alt="ARKA.gt"></a>
 
 **ARKA.gt**<br>
 <sub>Directorio de negocios y servicios verificados de Guatemala.</sub>
